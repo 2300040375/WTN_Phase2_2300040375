@@ -10,6 +10,9 @@ After GitHub Pages is enabled and the `Deploy GitHub Pages` workflow completes:
 
 The GitHub repository URL (`https://github.com/2300040375/WTN_Phase2_2300040375`) displays the source and project folders. The public website uses the GitHub Pages URL above.
 
+- [Capstone source folder](https://github.com/2300040375/WTN_Phase2_2300040375/tree/main/CapstoneProject)
+- [Lab exercise source folder](https://github.com/2300040375/WTN_Phase2_2300040375/tree/main/Lab_Practice_Exercises)
+
 The website is a self-contained HTML/CSS/JavaScript prototype. Admin, Owner, and Tenant views are switchable in the interface. Demo payments, statements, and maintenance changes are simulated and stored in the browser's local storage.
 
 The repository root is also a GitHub Pages landing page with direct links to the capstone and lab source.
