@@ -6,7 +6,9 @@ This repository keeps the capstone website and hands-on lab source in separate f
 
 After GitHub Pages is enabled and the `Deploy GitHub Pages` workflow completes:
 
-**[Open EstateFlow Property Management](./Capstone_Project/)**
+**[Open EstateFlow Property Management](https://2300040375.github.io/WTN_Phase2_2300040375/)**
+
+The GitHub repository URL (`https://github.com/2300040375/WTN_Phase2_2300040375`) displays the source and project folders. The public website uses the GitHub Pages URL above.
 
 The website is a self-contained HTML/CSS/JavaScript prototype. Admin, Owner, and Tenant views are switchable in the interface. Demo payments, statements, and maintenance changes are simulated and stored in the browser's local storage.
 
@@ -15,7 +17,7 @@ The repository root is also a GitHub Pages landing page with direct links to the
 ## Project layout
 
 ```text
-Capstone_Project/
+CapstoneProject/
   index.html                    EstateFlow property management prototype
 
 Lab_Practice_Exercises/
@@ -62,7 +64,7 @@ See `Lab_Practice_Exercises/Day-24-TypeScript/README.md` and `src/student.ts`.
 
 ## Publish with GitHub Pages
 
-The workflow in `.github/workflows/pages.yml` deploys the repository root on every push to `main`. In the repository's **Settings → Pages**, select **GitHub Actions** as the build and deployment source if it is not already selected. Once the workflow succeeds, the site is public at:
+The workflow in `.github/workflows/pages.yml` deploys the repository root on every push to `main`. In the repository's **Settings → Pages**, select **GitHub Actions** as the build and deployment source. The site is:
 
 `https://2300040375.github.io/WTN_Phase2_2300040375/`
 
